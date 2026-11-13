@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JP's Writing Prompt Generator</title>
+  <meta name="description" content="Spin a random setting, character and plot to start a story.">
+  <meta name="theme-color" content="#afc4df">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>
+      <img src="assets/header.png" width="1280" height="288" alt="JP's Writing Prompt Generator">
+    </h1>
+  </header>
+
+  <main class="machine">
+    <div class="rows">
+      <section class="row" data-category="setting">
+        <h2 class="row-label" id="label-setting">Setting/Action:</h2>
+        <div class="row-body">
+          <div class="field is-empty" role="group" aria-labelledby="label-setting">
+            <span class="field-text">Spin to see a random prompt</span>
+          </div>
+          <button type="button" class="btn freeze" disabled>
+            <svg class="flake" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/></svg>
+            <span class="freeze-label">Freeze</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="row" data-category="character">
+        <h2 class="row-label" id="label-character">Character:</h2>
+        <div class="row-body">
+          <div class="field is-empty" role="group" aria-labelledby="label-character">
+            <span class="field-text">Spin to see a random prompt</span>
+          </div>
+          <button type="button" class="btn freeze" disabled>
+            <svg class="flake" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/></svg>
+            <span class="freeze-label">Freeze</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="row" data-category="plot">
+        <h2 class="row-label" id="label-plot">Plot/Encounter:</h2>
+        <div class="row-body">
+          <div class="field is-empty" role="group" aria-labelledby="label-plot">
+            <span class="field-text">Spin to see a random prompt</span>
+          </div>
+          <button type="button" class="btn freeze" disabled>
+            <svg class="flake" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/></svg>
+            <span class="freeze-label">Freeze</span>
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <div class="actions">
+      <button type="button" class="btn spin" id="spin">Spin</button>
+      <button type="button" class="btn secondary" id="copy">Copy</button>
+      <button type="button" class="btn secondary" id="reset">Reset</button>
+    </div>
+
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+    <p class="sr-only" id="result" role="status" aria-live="polite"></p>
+  </main>
+
+  <script src="prompts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
