@@ -28,8 +28,7 @@ python3 -m http.server 8000
 
 ## Deploying
 
-It is a plain static site, so Vercel can import the repo as-is: framework
-preset "Other", no build command, output directory left as the repo root.
+It is a plain static site, hosted on GitHub Pages straight from the main branch (Settings, then Pages, deploy from branch, root folder). No build step is needed.
 
 ## Editing prompts
 
